@@ -15,6 +15,12 @@ while contador <= 4:
             contador += 1
     
 soma = sum(notas)
-media = soma /contador
+media = soma /len(notas)
 
 print(f"A mẽdia do estudante é de: {media:.2f}")
+if media >= 6:
+     print("aprovado")
+elif media >= 4:
+     print("recuperação")
+else:
+     print("reprovado")
