@@ -1,0 +1,17 @@
+[
+    {
+        "nome": "Carlos",
+        "telefone": "9999-1111",
+        "ativo": true
+    },
+    {
+        "nome": "Marina",
+        "telefone": null,
+        "ativo": false
+    },
+    {
+        "nome": "João",
+        "telefone": 4444,
+        "ativo": "ativo"
+    }
+]

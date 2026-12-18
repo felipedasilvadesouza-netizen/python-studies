@@ -1,0 +1,12 @@
+[
+    {
+        "titulo": "O pequeno Prícipe",
+        "paginas": 96,
+        "lido": true
+    },
+    {
+        "titulo": "Dom casmurro",
+        "paginas": 256,
+        "lido": false
+    }
+]

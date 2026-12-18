@@ -1,0 +1,24 @@
+{
+    "cidade": "Manaus",
+    "temperatura_atual": 31,
+    "previsao_proximos_dias": [
+        {
+            "dia": "Sexta",
+            "max": 33,
+            "min": 24,
+            "chuva": true
+        },
+        {
+            "dia": "Sábado",
+            "max": 30,
+            "min": 23,
+            "chuva": true
+        },
+        {
+            "dia": "Domingo",
+            "max": 34,
+            "min": 25,
+            "chuva": false
+        }
+    ]
+}

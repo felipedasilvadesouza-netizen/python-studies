@@ -1,0 +1,17 @@
+[
+    {
+        "nome": "Fortnite",
+        "ano": "2010",
+        "zerado": false
+    },
+    {
+        "nome": "minecraft",
+        "ano": "2015",
+        "zerado": true
+    },
+    {
+        "nome": "Roblox",
+        "ano": "2018",
+        "zerado": false
+    }
+]

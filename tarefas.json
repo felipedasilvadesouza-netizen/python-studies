@@ -1,0 +1,14 @@
+[
+    {
+        "titulo": "lava_louça",
+        "concluida": false
+    },
+    {
+        "titulo": "lava_louça",
+        "concluida": true
+    },
+    {
+        "titulo": "Passar pano",
+        "concluida": false
+    }
+]

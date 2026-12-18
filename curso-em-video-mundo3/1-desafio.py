@@ -5,9 +5,12 @@ numeros = (
 )
 
 while True:
-    numero_digitado = int(input("Digite um numero entre 0 a 20: "))
-    if numero_digitado >= 0 and numero_digitado <= 20:
-        print(f"O numero digitado é {numeros[numero_digitado]}")
-        break
-    else:
-        print("Digite um numero valido")
+    try:
+        numero_digitado = int(input("Digite um numero entre 0 a 20: "))
+        if numero_digitado >= 0 and numero_digitado <= 20:
+            print(f"O numero digitado é {numeros[numero_digitado]}")
+            break
+        else:
+            print("Digite um numero valido")
+    except ValueError:
+        print("digite um número valido")

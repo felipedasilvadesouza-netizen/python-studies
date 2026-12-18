@@ -5,7 +5,7 @@ times_brasileirao = [
 	'Atlético-PR', 'Bahia', 'São Paulo', 'Fluminense', 'Sport',
 	'Vitória', 'Coritiba', 'Avaí', 'Ponte Preta', 'Atlético-GO',
 ]
-print(f"times do brasileirão:",times_brasileirao)
+print("times do brasileirão:",times_brasileirao)
 print(f"OS cincos primeiros são {times_brasileirao[0:5]}")
 print(f"Os quatro ultimos são {times_brasileirao[16:20]}")
 times_brasileirao_ordem = sorted(times_brasileirao)
